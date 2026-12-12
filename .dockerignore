@@ -1,0 +1,8 @@
+.env
+__pycache__
+.vscode
+.ipynb_checkpoints
+anaconda_projects
+eval_*.xlsx
+test_*.py
+*.ipynb

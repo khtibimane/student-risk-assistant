@@ -1,0 +1,6 @@
+flask
+gunicorn
+pandas
+openpyxl
+python-dotenv
+google-genai
